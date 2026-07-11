@@ -1,0 +1,31 @@
+/* Basic structure */
+html,
+body,
+#root {
+    min-height: 100vh;
+    overflow-x: hidden;
+    touch-action: manipulation;
+    overscroll-behavior-x: contain;
+}
+
+#root {
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* Modal open */
+html.modal-open,
+body.modal-open {
+  overflow: hidden;
+}
+
+
+/* Autofill form input */
+input:-webkit-autofill {
+  -webkit-text-fill-color: white;
+  -webkit-box-shadow: 0 0 0 1000px #64748B inset;
+}
